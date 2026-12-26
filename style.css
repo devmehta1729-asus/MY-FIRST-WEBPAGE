@@ -1,0 +1,52 @@
+td {
+  border: 2px solid black;
+}
+#personal_data {
+  border: 2px solid rgb(0, 13, 255);
+  padding: 10px;
+  margin: 10px;
+}
+.personal_information {
+  border: 2px solid rgb(255, 0, 0);
+  padding: 10px;
+  margin: 10px;
+}
+
+body {
+  background: linear-gradient(
+    to right,
+    rgba(122, 9, 221, 0.771),
+    rgba(132, 0, 255, 0.771),
+    rgba(170, 47, 227, 0.904),
+    rgba(208, 1, 235, 0.771),
+    rgba(184, 2, 201, 0.771),
+    rgba(122, 9, 221, 0.771),
+    rgba(132, 0, 255, 0.771)
+  );
+}
+a:link {
+  color: rgb(36, 151, 101);
+}
+a:visited {
+  color: rgb(179, 0, 255);
+}
+a:hover {
+  color: rgb(49, 167, 6);
+}
+a:active {
+  color: brown;
+}
+button:disabled {
+  background: grey;
+  border-color: grey;
+  cursor: not-allowed;
+}
+
+button:enabled {
+  border: 5px solid gold;
+}
+body {
+  font-family:
+    "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Tahoma, Verdana,
+    Arial, Helvetica, sans-serif;
+}

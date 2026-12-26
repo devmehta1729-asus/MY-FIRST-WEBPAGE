@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CARD</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+        }
+        body {
+            background-color: #000000;
+            display: flex;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: #ffffff;
+            border-radius: 10px;
+            width: 300px;
+            height: 500px;
+            margin: 50px ;
+        }
+
+        img {
+            height: 50%;
+            width: 280px;
+            margin: 7px;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+
+        ol {
+            display: flex;
+            list-style: none;
+            gap: 8px;
+            font-size: 14px;
+            margin: -5px 7px;
+        }
+
+        ol>li {
+            border: 2px solid black;
+            border-radius: 7px;
+            background-color: lightgray;
+            padding: 5px;
+        }
+
+        h3 {
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            text-transform: uppercase;
+            margin: 10px 0px;
+            text-decoration:underline 3px solid black;
+        }
+
+        p {
+            margin: 5px;
+        }
+
+        .card button {
+            display: block;
+            margin: 20px auto 10px;
+            padding: 7px 35px;
+            background-color: #dceaff;
+            color: #4385c7;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <script src="script2.js"></script>
+    <div class="card">
+        <a href="https://en.wikipedia.org/wiki/Colosseum" target="_blank"><img src="card.png" alt="THE COLOSSEUM"></a> 
+        <div class="capsule">
+            <ol>
+                <li>ART</li>
+                <li>HISTORY</li>
+            </ol>
+            <h3>THE COLOSSEUM:</h3>
+            <p>The Colosseum is one of the most iconic landmarks of ancient Rome, Italy. Built nearly 2,000 years ago, this magnificent amphitheatre was used for gladiator battles, animal hunts, and public spectacles.It is locted in the capital of  the Itly,Rome.
+            </p>
+           <a href="https://en.wikipedia.org/wiki/Colosseum" target="_blank"><button>READ MORE</button></a>
+
+           <div class="card">
+
+        <a href="https://www.tripadvisor.in/Attraction_Review-g1202638-d1520846-Reviews-Lago_di_Braies-Braies_Province_of_South_Tyrol_Trentino_Alto_Adige.html"
+            target="_main">
+            <img src="lake.jpg" alt="Beautiful Lake">
+        </a>
+        <div class="capsule">
+            <ol>
+                <li>Nature</li>
+                <li>Lake</li>
+            </ol>
+        </div>
+
+        <h3>Lago di Braies</h3>
+
+        <p>
+            Lago di Braies is a beautiful lake surrounded by
+            mountains. Its crystal-clear water and peaceful
+            surroundings make it a wonderful destination.
+        </p>
+
+        <button><a href="https://www.tripadvisor.in/Attraction_Review-g1202638-d1520846-Reviews-Lago_di_Braies-Braies_Province_of_South_Tyrol_Trentino_Alto_Adige.html">Read More</button></a>
+
+    </div>
+
+</body>
+
+</html>
